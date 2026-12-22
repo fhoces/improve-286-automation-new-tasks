@@ -1,0 +1,5 @@
+# R 4.4.0 with haven 2.5.4 and readxl 1.4.3
+# Python 3.11 with:
+PyMuPDF==1.27.2
+pandas==2.2.3
+numpy==1.26.4

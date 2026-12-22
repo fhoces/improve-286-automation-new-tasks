@@ -1,0 +1,64 @@
+== Tier 1: the authors' processed panel, clean_data/panel_beaNAICS.dta
+PASS  1,830 rows, 61 industries, 1987 to 2016, no duplicate
+PASS  no missing value in the six columns read
+PASS  one capital price is not positive: securities, commodity contracts, and investments, 2008
+PASS  19 manufacturing industries, 570 rows
+PASS  change in task content: 1,767 values, missing where Stata would leave it missing
+PASS  weights sum to 1
+PASS  30 years in each result
+PASS  every series is 0 in 1987
+INFO  economy, 1987-2016: largest gap between the observed change and the sum of the four effects: 2.999 points in 2008 (last year 1.614)
+FAIL  economy: the four effects add up to the observed change within 2 points in every year
+INFO  manufacturing, 1987-2016: largest gap between the observed change and the sum of the four effects: 2.992 points in 2009 (last year 1.707)
+== Tier 2: the panel made again from the workbooks
+PASS  1,830 rows, all matched to the shipped panel
+PASS  bea_vadded: 1830 of 1830 cells agree (cell by cell), largest relative difference 0.0e+00
+PASS  bea_comp: 1830 of 1830 cells agree (cell by cell), largest relative difference 0.0e+00
+PASS  price_us: 1830 of 1830 cells agree (cell by cell), largest relative difference 0.0e+00
+PASS  population_us: 1830 of 1830 cells agree (cell by cell), largest relative difference 0.0e+00
+PASS  manufacturing: 1830 of 1830 cells agree (cell by cell), largest relative difference 0.0e+00
+PASS  bls_R_full: 1830 of 1830 cells agree (ratio to the shipped column, constant within an industry), largest relative difference 6.7e-08
+PASS  bls_W_adj: 1830 of 1830 cells agree (ratio to the shipped column, constant within an industry), largest relative difference 7.4e-08
+PASS  every point of the three panels equals tier 1 to four decimals (largest difference 1.8e-07)
+== Tier 3: 1947 to 1987, the authors' processed panel, clean_data/panel_bea72.dta
+INFO  industries with no capital price in some year: 2 (their change in task content is missing there, and Stata's sums skip it)
+INFO    Other transportation equipment: 41 of 41 years, 1.55% of the 1947 wage bill
+INFO    Security and commodity brokers: 41 of 41 years, 0.22% of the 1947 wage bill
+INFO  economy, 1947-1987: largest gap between the observed change and the sum of the four effects: 1.583 points in 1981 (last year 1.149)
+INFO  manufacturing, 1947-1987: largest gap between the observed change and the sum of the four effects: 1.522 points in 1981 (last year -0.054)
+== Against the numbers printed in the paper
+MISS  A 1987-2017 economy cum_task_content_i (cumulative, from shipped panel): -8.915 against -10, 10.85% [decides]
+MATCH B 1987-2017 economy cum_delta_wbill_us (rate, 29 years, from shipped panel): 1.374 against 1.33, 3.28% [supports]
+MATCH B 1987-2017 economy cum_delta_wbill_us (rate, 30 years, from shipped panel): 1.328 against 1.33, 0.17% [supports]
+MATCH C 1987-2017 economy cum_prod_effect_wbill (rate, 29 years, from shipped panel): 1.545 against 1.54, 0.32% [supports]
+MATCH C 1987-2017 economy cum_prod_effect_wbill (rate, 30 years, from shipped panel): 1.493 against 1.54, 3.03% [supports]
+MISS  D 1987-2017 economy cum_task_positive_5yr (rate, 29 years, from shipped panel): 0.402 against 0.35, 14.72% [supports]
+MISS  D 1987-2017 economy cum_task_positive_5yr (rate, 30 years, from shipped panel): 0.388 against 0.35, 10.9% [supports]
+MATCH E 1987-2017 economy cum_task_negative_5yr (rate, 29 years, from shipped panel): -0.715 against -0.7, 2.13% [supports]
+MATCH E 1987-2017 economy cum_task_negative_5yr (rate, 30 years, from shipped panel): -0.691 against -0.7, 1.28% [supports]
+MISS  F 1987-2017 economy cum_task_content_i (rate, 29 years, from shipped panel): -0.307 against -0.35, 12.17% [reported]
+MISS  F 1987-2017 economy cum_task_content_i (rate, 30 years, from shipped panel): -0.297 against -0.35, 15.1% [reported]
+MISS  G 1987-2017 manufacturing cum_task_negative_5yr (rate, 29 years, from shipped panel): -1.170 against -1.1, 6.39% [reported]
+MATCH G 1987-2017 manufacturing cum_task_negative_5yr (rate, 30 years, from shipped panel): -1.131 against -1.1, 2.84% [reported]
+MISS  H 1987-2017 manufacturing cum_task_negative_5yr (cumulative, from shipped panel): -33.937 against -30, 13.12% [reported]
+MATCH I 1987-2017 manufacturing cum_task_negative_5yr (cumulative, from shipped panel): -33.937 against -33, 2.84% [reported]
+MATCH J 1947-1987 economy cum_delta_wbill_us (rate, 40 years, from shipped panel): 2.470 against 2.5, 1.2% [reported]
+MATCH K 1947-1987 economy cum_prod_effect_wbill (rate, 40 years, from shipped panel): 2.362 against 2.4, 1.6% [reported]
+MATCH L 1947-1987 economy cum_task_negative_5yr (rate, 40 years, from shipped panel): -0.489 against -0.48, 1.84% [reported]
+MISS  M 1947-1987 economy cum_task_positive_5yr (rate, 40 years, from shipped panel): 0.450 against 0.47, 4.19% [reported]
+MISS  A 1987-2017 economy cum_task_content_i (cumulative, from workbooks): -8.915 against -10, 10.85% [decides]
+MATCH B 1987-2017 economy cum_delta_wbill_us (rate, 29 years, from workbooks): 1.374 against 1.33, 3.28% [supports]
+MATCH B 1987-2017 economy cum_delta_wbill_us (rate, 30 years, from workbooks): 1.328 against 1.33, 0.17% [supports]
+MATCH C 1987-2017 economy cum_prod_effect_wbill (rate, 29 years, from workbooks): 1.545 against 1.54, 0.32% [supports]
+MATCH C 1987-2017 economy cum_prod_effect_wbill (rate, 30 years, from workbooks): 1.493 against 1.54, 3.03% [supports]
+MISS  D 1987-2017 economy cum_task_positive_5yr (rate, 29 years, from workbooks): 0.402 against 0.35, 14.72% [supports]
+MISS  D 1987-2017 economy cum_task_positive_5yr (rate, 30 years, from workbooks): 0.388 against 0.35, 10.9% [supports]
+MATCH E 1987-2017 economy cum_task_negative_5yr (rate, 29 years, from workbooks): -0.715 against -0.7, 2.13% [supports]
+MATCH E 1987-2017 economy cum_task_negative_5yr (rate, 30 years, from workbooks): -0.691 against -0.7, 1.28% [supports]
+MISS  F 1987-2017 economy cum_task_content_i (rate, 29 years, from workbooks): -0.307 against -0.35, 12.17% [reported]
+MISS  F 1987-2017 economy cum_task_content_i (rate, 30 years, from workbooks): -0.297 against -0.35, 15.1% [reported]
+MISS  G 1987-2017 manufacturing cum_task_negative_5yr (rate, 29 years, from workbooks): -1.170 against -1.1, 6.39% [reported]
+MATCH G 1987-2017 manufacturing cum_task_negative_5yr (rate, 30 years, from workbooks): -1.131 against -1.1, 2.84% [reported]
+MISS  H 1987-2017 manufacturing cum_task_negative_5yr (cumulative, from workbooks): -33.937 against -30, 13.12% [reported]
+MATCH I 1987-2017 manufacturing cum_task_negative_5yr (cumulative, from workbooks): -33.937 against -33, 2.84% [reported]
+== 1 checks failed (MATCH and MISS lines are counted apart: 15 misses)

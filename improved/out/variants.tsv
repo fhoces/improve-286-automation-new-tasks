@@ -1,0 +1,5 @@
+variant	task_content	displacement	reinstatement	substitution	largest_identity_gap	gap_2007	gap_2008	gap_2016
+baseline	-8.915	-20.732	11.644	-0.273	2.999	1.586	2.999	1.614
+moving mean only where five years exist	-8.915	-17.636	8.922	-0.273	2.999	1.586	2.999	1.614
+1987 term left out of the running sum	-8.915	-19.801	11.162	-0.273	2.999	1.586	2.999	1.614
+negative capital price: labor share change kept, no substitution effect	-9.131	-20.983	11.547	-0.273	2.2	1.586	2.2	1.83

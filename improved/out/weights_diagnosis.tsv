@@ -1,0 +1,5 @@
+sector	weights	task_content	displacement	reinstatement	substitution	largest_identity_gap	gap_2016
+economy	base	-8.915	-20.732	11.644	-0.273	2.999	1.614
+economy	lagged	-5.894	-17.315	11.984	0.381	-2.129	-2.061
+manufacturing	base	-20.571	-33.937	12.541	-1.787	2.992	1.707
+manufacturing	lagged	-19.147	-31.563	11.937	-1.408	4.29	-0.097

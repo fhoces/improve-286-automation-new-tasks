@@ -1,0 +1,23 @@
+figure	panel	series	points	published_last_year	ours_last_year	mean_abs_difference	largest_difference	in_year
+Figure 5	A	cum_delta_wbill_us	30	39.83	39.83	0.001	0.002	1990
+Figure 5	A	cum_prod_effect_wbill	30	44.80	44.80	0.001	0.002	1990
+Figure 5	A	cum_composition	30	2.61	2.61	0.001	0.003	2009
+Figure 5	A	cum_substitution_i	30	-0.27	-0.27	0.004	0.020	1989
+Figure 5	A	cum_task_content_i	30	-8.92	-8.91	0.001	0.003	1997
+Figure 5	B	cum_task_positive_5yr	30	11.64	11.64	0.001	0.002	2009
+Figure 5	B	cum_task_negative_5yr	30	-20.73	-20.73	0.001	0.002	2016
+Figure 5	B	cum_task_content_i	30	-8.92	-8.91	0.001	0.001	2002
+Figure 5	C	cum_task_positive_5yr	30	12.54	12.54	0.001	0.002	1991
+Figure 5	C	cum_task_negative_5yr	30	-33.93	-33.94	0.001	0.003	2016
+Figure 5	C	cum_task_content_i	30	-20.57	-20.57	0.001	0.002	2011
+Figure 3	A	cum_delta_wbill_us	41	98.80	98.80	0.003	0.007	1966
+Figure 3	A	cum_prod_effect_wbill	41	94.47	94.46	0.003	0.007	1967
+Figure 3	A	cum_composition	41	1.36	1.36	0.003	0.007	1977
+Figure 3	A	cum_substitution_i	41	2.44	2.44	0.010	0.061	1981
+Figure 3	A	cum_task_content_i	41	-0.61	-0.61	0.003	0.006	1987
+Figure 3	B	cum_task_positive_5yr	41	18.01	18.01	0.001	0.002	1986
+Figure 3	B	cum_task_negative_5yr	41	-19.55	-19.55	0.001	0.002	1981
+Figure 3	B	cum_task_content_i	41	-0.61	-0.61	0.001	0.002	1952
+Figure 3	C	cum_task_positive_5yr	41	17.97	17.97	0.001	0.002	1952
+Figure 3	C	cum_task_negative_5yr	41	-21.22	-21.22	0.001	0.003	1965
+Figure 3	C	cum_task_content_i	41	-2.31	-2.31	0.001	0.002	1966

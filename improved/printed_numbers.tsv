@@ -1,0 +1,14 @@
+id	period	sector	series	kind	printed	digits	role	place
+A	1987-2017	economy	cum_task_content_i	cumulative	-10	0	decides	NBER w25684 p. 15
+B	1987-2017	economy	cum_delta_wbill_us	rate	1.33	2	supports	NBER w25684 p. 15
+C	1987-2017	economy	cum_prod_effect_wbill	rate	1.54	2	supports	NBER w25684 p. 15
+D	1987-2017	economy	cum_task_positive_5yr	rate	0.35	2	supports	NBER w25684 p. 15
+E	1987-2017	economy	cum_task_negative_5yr	rate	-0.7	1	supports	NBER w25684 pp. 15-16
+F	1987-2017	economy	cum_task_content_i	rate	-0.35	2	reported	NBER w25684 p. 15
+G	1987-2017	manufacturing	cum_task_negative_5yr	rate	-1.1	1	reported	NBER w25684 p. 16
+H	1987-2017	manufacturing	cum_task_negative_5yr	cumulative	-30	0	reported	NBER w25684 p. 16
+I	1987-2017	manufacturing	cum_task_negative_5yr	cumulative	-33	0	reported	NBER w25684 p. A-12
+J	1947-1987	economy	cum_delta_wbill_us	rate	2.5	1	reported	NBER w25684 p. 14
+K	1947-1987	economy	cum_prod_effect_wbill	rate	2.4	1	reported	NBER w25684 p. 15
+L	1947-1987	economy	cum_task_negative_5yr	rate	-0.48	2	reported	NBER w25684 p. 15
+M	1947-1987	economy	cum_task_positive_5yr	rate	0.47	2	reported	NBER w25684 p. 15

@@ -1,0 +1,35 @@
+id	period	sector	series	role	kind	years	start	cumulative	ours	printed	difference_pct	rounds_to_printed	pass
+A	1987-2017	economy	cum_task_content_i	decides	cumulative	NA	shipped panel	-8.914901	-8.914901	-10	10.85	FALSE	FALSE
+B	1987-2017	economy	cum_delta_wbill_us	supports	rate	29	shipped panel	39.833627	1.373573	1.33	3.28	FALSE	TRUE
+B	1987-2017	economy	cum_delta_wbill_us	supports	rate	30	shipped panel	39.833627	1.327788	1.33	0.17	TRUE	TRUE
+C	1987-2017	economy	cum_prod_effect_wbill	supports	rate	29	shipped panel	44.801394	1.544876	1.54	0.32	TRUE	TRUE
+C	1987-2017	economy	cum_prod_effect_wbill	supports	rate	30	shipped panel	44.801394	1.49338	1.54	3.03	FALSE	TRUE
+D	1987-2017	economy	cum_task_positive_5yr	supports	rate	29	shipped panel	11.644087	0.40152	0.35	14.72	FALSE	FALSE
+D	1987-2017	economy	cum_task_positive_5yr	supports	rate	30	shipped panel	11.644087	0.388136	0.35	10.9	FALSE	FALSE
+E	1987-2017	economy	cum_task_negative_5yr	supports	rate	29	shipped panel	-20.731998	-0.714896	-0.7	2.13	TRUE	TRUE
+E	1987-2017	economy	cum_task_negative_5yr	supports	rate	30	shipped panel	-20.731998	-0.691067	-0.7	1.28	TRUE	TRUE
+F	1987-2017	economy	cum_task_content_i	reported	rate	29	shipped panel	-8.914901	-0.30741	-0.35	12.17	FALSE	FALSE
+F	1987-2017	economy	cum_task_content_i	reported	rate	30	shipped panel	-8.914901	-0.297163	-0.35	15.1	FALSE	FALSE
+G	1987-2017	manufacturing	cum_task_negative_5yr	reported	rate	29	shipped panel	-33.93742	-1.170256	-1.1	6.39	FALSE	FALSE
+G	1987-2017	manufacturing	cum_task_negative_5yr	reported	rate	30	shipped panel	-33.93742	-1.131247	-1.1	2.84	TRUE	TRUE
+H	1987-2017	manufacturing	cum_task_negative_5yr	reported	cumulative	NA	shipped panel	-33.93742	-33.93742	-30	13.12	FALSE	FALSE
+I	1987-2017	manufacturing	cum_task_negative_5yr	reported	cumulative	NA	shipped panel	-33.93742	-33.93742	-33	2.84	FALSE	TRUE
+J	1947-1987	economy	cum_delta_wbill_us	reported	rate	40	shipped panel	98.795685	2.469892	2.5	1.2	TRUE	TRUE
+K	1947-1987	economy	cum_prod_effect_wbill	reported	rate	40	shipped panel	94.46252	2.361563	2.4	1.6	TRUE	TRUE
+L	1947-1987	economy	cum_task_negative_5yr	reported	rate	40	shipped panel	-19.552553	-0.488814	-0.48	1.84	FALSE	TRUE
+M	1947-1987	economy	cum_task_positive_5yr	reported	rate	40	shipped panel	18.012062	0.450302	0.47	4.19	FALSE	FALSE
+A	1987-2017	economy	cum_task_content_i	decides	cumulative	NA	workbooks	-8.914901	-8.914901	-10	10.85	FALSE	FALSE
+B	1987-2017	economy	cum_delta_wbill_us	supports	rate	29	workbooks	39.833627	1.373573	1.33	3.28	FALSE	TRUE
+B	1987-2017	economy	cum_delta_wbill_us	supports	rate	30	workbooks	39.833627	1.327788	1.33	0.17	TRUE	TRUE
+C	1987-2017	economy	cum_prod_effect_wbill	supports	rate	29	workbooks	44.801394	1.544876	1.54	0.32	TRUE	TRUE
+C	1987-2017	economy	cum_prod_effect_wbill	supports	rate	30	workbooks	44.801394	1.49338	1.54	3.03	FALSE	TRUE
+D	1987-2017	economy	cum_task_positive_5yr	supports	rate	29	workbooks	11.644087	0.40152	0.35	14.72	FALSE	FALSE
+D	1987-2017	economy	cum_task_positive_5yr	supports	rate	30	workbooks	11.644087	0.388136	0.35	10.9	FALSE	FALSE
+E	1987-2017	economy	cum_task_negative_5yr	supports	rate	29	workbooks	-20.731998	-0.714896	-0.7	2.13	TRUE	TRUE
+E	1987-2017	economy	cum_task_negative_5yr	supports	rate	30	workbooks	-20.731998	-0.691067	-0.7	1.28	TRUE	TRUE
+F	1987-2017	economy	cum_task_content_i	reported	rate	29	workbooks	-8.914901	-0.30741	-0.35	12.17	FALSE	FALSE
+F	1987-2017	economy	cum_task_content_i	reported	rate	30	workbooks	-8.914901	-0.297163	-0.35	15.1	FALSE	FALSE
+G	1987-2017	manufacturing	cum_task_negative_5yr	reported	rate	29	workbooks	-33.93742	-1.170256	-1.1	6.39	FALSE	FALSE
+G	1987-2017	manufacturing	cum_task_negative_5yr	reported	rate	30	workbooks	-33.93742	-1.131247	-1.1	2.84	TRUE	TRUE
+H	1987-2017	manufacturing	cum_task_negative_5yr	reported	cumulative	NA	workbooks	-33.93742	-33.93742	-30	13.12	FALSE	FALSE
+I	1987-2017	manufacturing	cum_task_negative_5yr	reported	cumulative	NA	workbooks	-33.93742	-33.93742	-33	2.84	FALSE	TRUE

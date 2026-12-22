@@ -1,0 +1,8 @@
+column	cells	within	tolerance	largest_relative_difference	compared
+bea_vadded	1830	1830	1e-06	0	cell by cell
+bea_comp	1830	1830	1e-06	0	cell by cell
+price_us	1830	1830	1e-06	0	cell by cell
+population_us	1830	1830	1e-06	0	cell by cell
+manufacturing	1830	1830	0	0	cell by cell
+bls_R_full	1830	1830	1e-05	6.67481740990183e-08	ratio to the shipped column, constant within an industry
+bls_W_adj	1830	1830	1e-05	7.4198809318915e-08	ratio to the shipped column, constant within an industry

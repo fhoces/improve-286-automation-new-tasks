@@ -1,0 +1,7 @@
+__pycache__/
+*.pdf
+*.zip
+# made from the authors' files, not kept here
+improved/out/panel_ours.csv
+improved/out/published_figure_points.tsv
+.DS_Store
