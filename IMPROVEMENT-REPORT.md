@@ -5,8 +5,8 @@
 | Study | Automation and New Tasks: How Technology Displaces and Reinstates Labor |
 | Authors | Daron Acemoglu and Pascual Restrepo, 2019 |
 | Version used | Journal of Economic Perspectives 33(2), 3-30, https://doi.org/10.1257/jep.33.2.3, and NBER Working Paper 25684 for the appendix |
-| Census score before | 4 of 7: licensed software (needs Stata) |
-| Census score after | 5 of 7: translation to R of the part behind Figure 5, run on the authors' package; the text's "10 percent" is missed (8.9). Mark "our translation" |
+| Census score before | 3 of 6: licensed software (needs Stata) |
+| Census score after | 4 of 6: translation to R of the part behind Figure 5, run on the authors' package; the text's "10 percent" is missed (8.9). Mark "our translation" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (translation, checks, report), a second Claude Opus 5.6 agent (second check); plan by Claude Fable 5.2, under the census project's improvement protocol |
 | Cost | 4.77 dollars at API list prices: 2.21 for the code and its checks and 2.56 for the second check, both of 22 December |
@@ -17,7 +17,7 @@ behind the main figure to R and runs it, first on the authors' processed panel a
 BEA and BLS workbooks in their package. All points of the published figure come out. Some numbers of the text do not. The main one is
 the "10 percent" fall in labor demand from changes in task content: the code gives 8.9, and the authors' own plotted line for it ends at -8.92. All 11 series of the authors' Figure 5 agree with the run. Nothing suggests that the authors made an error: where the 10 percent comes from is not known.
 
-The project lead ruled on 22 December 2026 that, when a paper's text and its own figure disagree, the headline number the paper states decides. The text says 10 percent and the run gives 8.9. That is a miss, so the study moves from 4 to 5 of 7.
+The project lead ruled on 22 December 2026 that, when a paper's text and its own figure disagree, the headline number the paper states decides. The text says 10 percent and the run gives 8.9. That is a miss, so the study moves from 3 to 4 of 6.
 
 ## 2. What the authors published
 The "Replication Files" of this paper: a package with 24 Stata programs, raw workbooks, processed files and a readme, on the first author's data page at MIT
@@ -106,7 +106,7 @@ Full list in `improved/out/choices.tsv`.
 
 - **What decides the match.** The main output is a figure that prints no numbers, and the text and the figure disagree. The project lead
   ruled on 22 December 2026 that, when a paper's text and its own figure disagree, the headline number the paper states decides. This is settled.
-  The text says 10 percent and the run gives 8.9: a miss, so 5 of 7. The authors' own plotted line ends at -8.92 and agrees with the run.
+  The text says 10 percent and the run gives 8.9: a miss, so 4 of 6. The authors' own plotted line ends at -8.92 and agrees with the run.
 
 | What could decide | Compared how | Match | Level |
 |---|---|---|---|
